@@ -1,0 +1,5 @@
+{
+  "name": "mini-topcoat",
+  "type": "module",
+  "scripts": { "start": "bun --watch app.js", "test": "bun test" }
+}
