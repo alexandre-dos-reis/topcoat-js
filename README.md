@@ -1,4 +1,4 @@
-# mini-topcoat
+# topcoat-js
 
 Une version miniature de [Topcoat](https://github.com/tokio-rs/topcoat) en JavaScript avec Bun, pour comprendre son fonctionnement.
 
