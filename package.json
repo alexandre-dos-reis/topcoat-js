@@ -1,5 +1,15 @@
 {
   "name": "topcoat-js",
   "type": "module",
-  "scripts": { "start": "bun --watch app.js", "test": "bun test" }
+  "scripts": {
+    "start": "bun --watch app.tsx",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "acorn": "^8.19.0",
+    "acorn-walk": "^8.3.5"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.5"
+  }
 }
